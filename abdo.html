@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>🍕 بيتزا عبده| أفضل بيتزا في المدينة</title>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Cairo&display=swap');
+
+    body {
+      font-family: 'Cairo', sans-serif;
+      margin: 0;
+      background: #fff8f0;
+      color: #333;
+      scroll-behavior: smooth;
+    }
+
+    header {
+      background-color: #d62828;
+      color: #fff;
+      padding: 10px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 10;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 15px;
+      margin: 0;
+      padding: 0;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover,
+    nav a.active {
+      border-bottom: 2px solid #fcbf49;
+    }
+
+    /* ===== الخلفية المتحركة ===== */
+    .hero {
+      text-align: center;
+      padding: 100px 20px;
+      color: #fff;
+      background: linear-gradient(-45deg, #fcbf49, #d62828, #f77f00, #fcbf49);
+      background-size: 400% 400%;
+      animation: gradientMove 15s ease infinite;
+      border-radius: 0 0 50px 50px;
+    }
+
+    @keyframes gradientMove {
+      0% {
+        background-position: 0% 50%;
+      }
+      50% {
+        background-position: 100% 50%;
+      }
+      100% {
+        background-position: 0% 50%;
+      }
+    }
+
+    .hero h2 {
+      font-size: 2.5em;
+      margin-bottom: 10px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.4);
+    }
+
+    .hero .btn {
+      background-color: #fff;
+      color: #d62828;
+      padding: 10px 25px;
+      border-radius: 5px;
+      text-decoration: none;
+      font-weight: bold;
+      display: inline-block;
+      margin-top: 10px;
+      transition: 0.3s;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+    }
+
+    .hero .btn:hover {
+      background-color: #fcbf49;
+      color: #000;
+      box-shadow: 0 6px 8px rgba(0,0,0,0.2);
+    }
+
+    /* === المنيو === */
+    .menu {
+      text-align: center;
+      padding: 60px 20px;
+    }
+
+    .menu h2 {
+      font-size: 2em;
+      color: #d62828;
+    }
+
+    .menu-grid {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 25px;
+      margin-top: 30px;
+    }
+
+    .menu-item {
+      background: #fff;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.1);
+      width: 260px;
+      text-align: center;
+      padding: 15px;
+      transition: 0.3s;
+    }
+
+    .menu-item:hover {
+      transform: scale(1.05);
+    }
+
+    .menu-item img {
+      width: 100%;
+      border-radius: 10px;
+    }
+
+    .menu-item span {
+      color: #d62828;
+      font-weight: bold;
+    }
+
+    /* === من نحن === */
+    .about {
+      background: #fff3e0;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .about h2 {
+      color: #d62828;
+      font-size: 2em;
+    }
+
+    .about p {
+      max-width: 600px;
+      margin: 10px auto;
+      line-height: 1.7;
+    }
+
+    /* === تواصل معنا === */
+    .contact {
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .contact h2 {
+      color: #d62828;
+      font-size: 2em;
+    }
+
+    form {
+      display: flex;
+      flex-direction: column;
+      gap: 10px;
+      max-width: 400px;
+      margin: 20px auto;
+    }
+
+    form input,
+    form textarea {
+      padding: 10px;
+      border: 1px solid #ccc;
+      border-radius: 6px;
+      font-family: inherit;
+    }
+
+    form button {
+      background-color: #d62828;
+      color: #fff;
+      padding: 10px;
+      border: none;
+      border-radius: 6px;
+      font-weight: bold;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+
+    form button:hover {
+      background-color: #f77f00;
+    }
+
+    /* === الفوتر === */
+    footer {
+      background-color: #d62828;
+      color: #fff;
+      text-align: center;
+      padding: 15px;
+      margin-top: 40px;
+    }
+  </style>
+</head>
+<body>
+  <!-- ===== الهيدر ===== -->
+  <header>
+    <h1>🍕 بيتزا عبده</h1>
+    <nav>
+      <ul>
+        <li><a href="#home" class="active">الرئيسية</a></li>
+        <li><a href="#menu">المنيو</a></li>
+        <li><a href="#about">من نحن</a></li>
+        <li><a href="#contact">تواصل معنا</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===== الرئيسية ===== -->
+  <section class="hero" id="home">
+    <h2>استمتع بأفضل بيتزا في المدينة 🍕</h2>
+    <p>بيتزا طازجة، مكونات فاخرة، ومذاق لا يُنسى!</p>
+    <a href="#menu" class="btn">تصفح المنيو</a>
+  </section>
+
+  <!-- ===== المنيو ===== -->
+  <section class="menu" id="menu">
+    <h2>قائمة الطعام</h2>
+    <div class="menu-grid">
+      <div class="menu-item">
+        <img src="WhatsApp Image 2025-10-13 at 19.44.25_334fd196.jpg" alt="مارجريتا" />
+        <h3>بيتزا مارجريتا</h3>
+        <p>جبنة موتزاريلا، صوص طماطم، ريحان</p>
+        <span>180جنيه</span>
+      </div>
+
+      <div class="menu-item">
+        <img src="WhatsApp Image 2025-10-13 at 19.44.23_f005bc91.jpg" alt="ببروني" />
+        <h3>بيتزا ببروني</h3>
+        <p>ببروني لذيذ مع صوص ديلا الخاص</p>
+        <span>140 جنيه</span>
+      </div>
+
+      <div class="menu-item">
+        <img src="WhatsApp Image 2025-10-13 at 19.44.24_49c64735.jpg" alt="خضار" />
+        <h3>بيتزا خضار</h3>
+        <p>خضروات طازجة وصوص الجبن الأبيض</p>
+        <span>120 جنيه</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== من نحن ===== -->
+  <section class="about" id="about">
+    <h2>من نحن</h2>
+    <p>
+      بدأت "بيتزا عبده" عام 2010 في قلب القاهرة بشغف لتقديم البيتزا الإيطالية الأصيلة
+      بمكونات محلية طازجة، ووصفات سرية توارثناها جيلاً بعد جيل.
+    </p>
+    <p>
+      نؤمن أن البيتزا الجيدة تجمع الناس على طاولة واحدة، ولهذا نعد كل بيتزا بحب ❤️
+    </p>
+  </section>
+
+  <!-- ===== تواصل معنا ===== -->
+  <section class="contact" id="contact">
+    <h2>تواصل معنا</h2>
+    <form>
+      <input type="text" placeholder="الاسم الكامل" required />
+      <input type="email" placeholder="البريد الإلكتروني" required />
+      <textarea placeholder="اكتب رسالتك هنا..." rows="5" required></textarea>
+      <button type="submit">إرسال</button>
+    </form>
+  </section>
+
+  <!-- ===== الفوتر ===== -->
+  <footer>
+    <p>📞 01011804022 | 📍 القاهرة، مصر</p>
+    <p>© 2025 بيتزا ديلا | جميع الحقوق محفوظة</p>
+  </footer>
+</body>
+</html>
